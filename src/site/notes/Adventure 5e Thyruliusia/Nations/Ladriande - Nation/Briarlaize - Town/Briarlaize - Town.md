@@ -2,6 +2,8 @@
 {"dg-publish":true,"permalink":"/adventure-5e-thyruliusia/nations/ladriande-nation/briarlaize-town/briarlaize-town/","dg-note-properties":{}}
 ---
 
+#city
+
 # Briarlaize
 
 The Town of Briarlaize is second in size only to the capital of Ladriande.  Sitting at the crossroads of the Grand East Road and the winding Silvervein River, Briarlaize is the undisputed breadbasket of the realm. Because it lies a mere thirty miles from the capital, the town operates as a massive, bustling supply depot where the harvests of a hundred surrounding farms are sorted, taxed, and loaded onto river barges or heavy wagon trains.

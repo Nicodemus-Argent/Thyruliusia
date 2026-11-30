@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/adventure-5e-thyruliusia/nations/deldruke-kingdom-nation/giledzar-capital/","dg-note-properties":{}}
 ---
 
-
+#city 
 
 
 In the norther most faces of the Ravencrag Mountains [[Ravencrag Mountains\|Ravencrag Mountains]] (named by the Elves of Naven Forest  [[Naven Forest\|Naven Forest]]) is the city of Giledzar. It is not the true power home of this vast underground nation, but it is the prominent hub from which commerce and politic are managed.

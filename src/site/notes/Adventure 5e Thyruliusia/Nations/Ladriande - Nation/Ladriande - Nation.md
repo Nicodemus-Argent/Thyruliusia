@@ -2,11 +2,12 @@
 {"dg-publish":true,"permalink":"/adventure-5e-thyruliusia/nations/ladriande-nation/ladriande-nation/","dg-note-properties":{}}
 ---
 
+#nation
 # Ladriande - Nation
 
-![Ladriande Coat of Arms.jpg\|634](/img/user/Ladriande%20Coat%20of%20Arms.jpg)
+![Ladriande Coat of Arms.jpg\|634](/img/user/Adventure%205e%20Thyruliusia/XX%20Image%20Storage/Ladriande%20Coat%20of%20Arms.jpg)
 
-Ruler: [[Adventure 5e Thyruliusia/Nations/Ladriande - Nation/Lord Velindiel\|Lord Velindiel]]
+Ruler: [[Adventure 5e Thyruliusia/Nations/Ladriande - Nation/NPC Ladriande/Lord Velindiel\|Lord Velindiel]]
 
 Size: 25 hex X 14 hex, approximately 95,000 square miles.
 
@@ -61,7 +62,7 @@ Land masses and important geographic features.
 **Common Name:**  Ladriande
 **Demonym:**  Ladriandian
 **Government:**  Sovereign
-**Head of State:**  [[Adventure 5e Thyruliusia/Nations/Ladriande - Nation/Lord Velindiel\|Lord Velindiel]]
+**Head of State:**  [[Adventure 5e Thyruliusia/Nations/Ladriande - Nation/NPC Ladriande/Lord Velindiel\|Lord Velindiel]]
 **Capital:**  [[Adventure 5e Thyruliusia/Nations/Ladriande - Nation/Ladriande - Capital/Ladriande - Capital\|Ladriande - Capital]]
 **Population:**  97,000
 **Area / Size:**  505 hex (24 mile)

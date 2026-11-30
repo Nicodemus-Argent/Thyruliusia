@@ -2,6 +2,8 @@
 {"dg-publish":true,"permalink":"/adventure-5e-thyruliusia/species/elf-forest-green/","dg-note-properties":{}}
 ---
 
+#species 
+
 The Tree-Woven Canopy of the Green Elves
 
 - **Culture & Magic:** Influenced by their horned _Magic: The Gathering_ aesthetics, these elves practice a slow, generational form of biomancy. They do not cut stone or lumber. Instead, they guide the growth of massive, braided trees over a century to create living fortresses in the clouds.

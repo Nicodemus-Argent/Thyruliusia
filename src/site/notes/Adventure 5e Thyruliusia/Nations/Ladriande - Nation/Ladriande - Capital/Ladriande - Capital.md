@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/adventure-5e-thyruliusia/nations/ladriande-nation/ladriande-capital/ladriande-capital/","dg-note-properties":{}}
 ---
 
-
+#city 
 # Capital of Ladriande
 
 ## Renown - Overall
@@ -32,7 +32,7 @@ A large, circular city spanning a river. Two full levels, circles, of city walls
 20% Beastfolk and others
 
 ## Government & Authority
-- Governing authority: Sovereign Lord  [[Adventure 5e Thyruliusia/Nations/Ladriande - Nation/Lord Velindiel\|Lord Velindiel]]
+- Governing authority: Sovereign Lord  [[Adventure 5e Thyruliusia/Nations/Ladriande - Nation/NPC Ladriande/Lord Velindiel\|Lord Velindiel]]
 - Local leadership: Merchant Guild
 - Political affiliations: Allies of Giledzar   [[Adventure 5e Thyruliusia/Nations/Deldruke Kingdom - Nation/Deldruke Kingdom - Nation\|Deldruke Kingdom - Nation]]
 

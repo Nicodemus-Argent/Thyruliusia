@@ -2,6 +2,8 @@
 {"dg-publish":true,"permalink":"/adventure-5e-thyruliusia/nations/ladriande-nation/fairmeadow-village/fairmeadow-village/","dg-note-properties":{}}
 ---
 
+#city 
+
 Population ~ 1,000 with many more farms further out and down the road.
 
 Fairmeadow is a small, prosperous farming village where [[Adventure 5e Thyruliusia/Species/Human - Stone\|Humans]]  and [[Adventure 5e Thyruliusia/Species/Halfling - Hin\|Hin]]  live side by side, with a small mix of elves, dwarves, and beast folk. Its strength is agriculture, with glass bricks and modest blown-glass work as a secondary livelihood.

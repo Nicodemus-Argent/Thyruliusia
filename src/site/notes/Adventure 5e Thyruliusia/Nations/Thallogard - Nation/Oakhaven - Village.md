@@ -2,6 +2,8 @@
 {"dg-publish":true,"permalink":"/adventure-5e-thyruliusia/nations/thallogard-nation/oakhaven-village/","dg-note-properties":{}}
 ---
 
+#city
+
 Village Profile: Oakhaven-on-Mist (Thallogard)
 
 - **Population:** Approximately **450 residents**. The community consists mostly of antlered cervine Green Elves, with a small, permanent district of traveling Hill Dwarves and Human river-merchants.

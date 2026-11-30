@@ -2,6 +2,8 @@
 {"dg-publish":true,"permalink":"/adventure-5e-thyruliusia/species/elf-sun-golden/","dg-note-properties":{}}
 ---
 
+#species 
+
 Note: While the other elves are regularly called 'Gray', 'Green', or 'Dark' by others, only these Elves call themselves "Sun" or "Golden", and others mock them. The most other people are willing to grant them is "High" Elves. But that is usually said sarcastically.
 
 The Sun Elves are the only ones that are as tall as humans, 5 to 6.5 feet tall.
